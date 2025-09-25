@@ -1,0 +1,39 @@
+const main = document.getElementById('main');
+let chosenLanguage = "Norwegian";
+
+//Må lagres med toISOString for å kunne beholde den når du edit, dataen skjønner ikke det
+//den andre veien som en dato, bare som en string
+let tasks = [
+    {description: "Handle til middag", isDone: false, person: "Gyda", deadline: new Date("2025-09-25").toISOString().substring(0,10), doneDate: ""},
+    {description: "Lage middag", isDone: false, person: "Christian", deadline: new Date("2025-09-26").toISOString().substring(0,10), doneDate: ""},
+    {description: "Spise middag", isDone: false, person: "Mali", deadline: new Date("2025-09-26").toISOString().substring(0,10), doneDate: ""},
+];
+
+let tempDeadline;
+
+const translation = {
+    Norwegian: {
+        languageButton: "English",
+        task: "Gjøremål",
+        done: "Gjort",
+        person: "Ansvarlig",
+        deadline: "Frist",
+        completed: "Dato fullført",
+        delete: "Slett",
+        edit: "Rediger",
+        save: "Lagre",
+        addTaskButton: "Legg til gjøremål",
+    },
+    English: {
+        languageButton: "Norsk",
+        task: "Task",
+        done: "Done",
+        person: "Responsible",
+        deadline: "Deadline",
+        completed: "Day completed",
+        delete: "Delete",
+        edit: "Edit",
+        save: "Save",
+        addTaskButton: "Add task",
+    }
+}

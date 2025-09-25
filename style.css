@@ -1,0 +1,30 @@
+body{
+    font-family: cursive;
+}
+button{
+    font-family: cursive;
+}
+table, tr, td, th{
+    border: 1px solid lightgray;
+    border-collapse: collapse;
+}
+td, th{
+    padding: 4px;
+}
+th{
+    background-color: darkmagenta;
+    border: 1px solid darkmagenta;
+    color: #FFCBA4;
+}
+tr:nth-child(even){
+    background: rgb(185, 144, 185);
+}
+tr:nth-child(odd){
+    background: rgb(220, 189, 220);
+}
+.checkbox{
+    text-align: center;
+}
+.language{
+    margin: 5px;
+}
