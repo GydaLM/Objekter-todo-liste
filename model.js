@@ -11,7 +11,10 @@ let tasks = [
 ];
 
 let tempDeadline;
-
+//Bruk [{}] når det spiller en rolle hvilken rekkefølge listen er i, feks når man bruker det i en loop
+//  hente ut i kode: tasks[0].description er "Handle til middag", tasks[2].person er "Mali"
+//Bruk {navn{}} når du vil ha tak i ting ved hjelp av navn og ikke tall
+//  hente ut i kode: translation.Norwegian.task er "Gjøremål", translation.English.person er "Responsible"
 const translation = {
     Norwegian: {
         languageButton: "English",
