@@ -3,6 +3,7 @@ body{
 }
 button{
     font-family: cursive;
+    cursor: pointer;
 }
 table, tr, td, th{
     border: 1px solid lightgray;
@@ -27,4 +28,6 @@ tr:nth-child(odd){
 }
 .language{
     margin: 5px;
+    border: none;
+    background-color: rgb(220, 189, 220);
 }

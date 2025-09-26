@@ -7,6 +7,7 @@ let tasks = [
     {description: "Handle til middag", isDone: false, person: "Gyda", deadline: new Date("2025-09-25").toISOString().substring(0,10), doneDate: ""},
     {description: "Lage middag", isDone: false, person: "Christian", deadline: new Date("2025-09-26").toISOString().substring(0,10), doneDate: ""},
     {description: "Spise middag", isDone: false, person: "Mali", deadline: new Date("2025-09-26").toISOString().substring(0,10), doneDate: ""},
+    {description: "Vaske opp", isDone: false, person: "Etson", deadline: new Date("2025-09-27").toISOString().substring(0,10), doneDate: ""},
 ];
 
 let tempDeadline;
